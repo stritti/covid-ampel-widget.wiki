@@ -3,9 +3,16 @@
 Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget ab iOS auf dem Homescreen installieren:
 
 - Die kostenlose iOS-App [Glimpse 2](https://apps.apple.com/de/app/glimpse-2/id1524217845) installieren
+  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6912.jpg)
+  
 - Das [Covid-19 Ampel-Widget](https://stritti.github.io/covid-ampel-widget/) öffnen
 - Den gewünschten Landkreis auswählen
 - Nun im Teilen-Menü die Option "Add page to Glimpse" suchen und auswählen
+  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6915.jpg)
+  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6916.jpg)
 - Wird das Widget richtig angezeigt, mit "Add" hinzufügen
+  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6917.jpg)
 
 Nun kann auf dem Homescreen ein Widget von Glimpse hinzugefügt werden.
+
+![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6911.jpg)
