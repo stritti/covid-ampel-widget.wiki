@@ -10,5 +10,5 @@ Dieses Widget stellt diesen Wert übersichtlich für den ausgewählten Landkreis
 
 Über zusätzliche Apps kann dieses Widget somit direkt auf den Homescreen des Smartphones platziert werden:
 
-* [Anleitung für iOS]
-* [Anleitung für Android]
+* [Anleitung für iOS](Anleitung-iOS)
+* [Anleitung für Android](Anleitung-Android)
