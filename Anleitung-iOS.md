@@ -1,9 +1,9 @@
 # Anleitung für iOS
 
-Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget ab iOS auf dem Homescreen installieren:
+Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget ab iOS 14 auf dem Homescreen installieren:
 
 - Die kostenlose iOS-App [Glimpse 2](https://apps.apple.com/de/app/glimpse-2/id1524217845) installieren
-  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6912.jpg)
+  ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6912.jpg | width=100)
   
 - Das [Covid-19 Ampel-Widget](https://stritti.github.io/covid-ampel-widget/) öffnen
 - Den gewünschten Landkreis auswählen
