@@ -12,6 +12,7 @@ Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget ab iOS 14 auf dem Hom
   
   <img src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6915.jpg" width="240" alt="Share" border="1" />  <img src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6916.jpg" width="240" alt="Add to Glimpse" />
 - Wird das Widget richtig angezeigt, mit "Add" hinzufügen
+  
   <img src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6917.jpg" width="240" alt="Add Widget" />
 
 Nun kann auf dem Homescreen ein Widget von Glimpse hinzugefügt werden.
