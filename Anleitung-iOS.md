@@ -10,7 +10,7 @@ Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget ab iOS 14 auf dem Hom
 - Den gewünschten Landkreis auswählen
 - Nun im Teilen-Menü die Option "Add page to Glimpse" suchen und auswählen
   
-  <img SRC="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6915.jpg" width="480" alt="Share" />
+  <img SRC="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6915.jpg" width="480" alt="Share" border="1" />
 
   ![Covid-19 Ampel-Widget](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/IMG_6916.jpg)
 - Wird das Widget richtig angezeigt, mit "Add" hinzufügen
