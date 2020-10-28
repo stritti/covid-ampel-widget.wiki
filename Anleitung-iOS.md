@@ -25,4 +25,4 @@ Wird das Widget nicht richtig angezeigt (weiße Seite), dann am besten in den Wi
 
 Die grüne Fußleiste kann über die Widget-Optionen deaktiviert werden.
 
-<IMG src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/ios-glimpse-settings.jpeg" width="420" alt="Widget options"/>
+<IMG src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/ios-glimpse-settings.jpeg" width="240" alt="Widget options"/>
