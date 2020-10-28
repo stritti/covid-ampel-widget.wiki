@@ -21,8 +21,8 @@ Nun kann auf dem Homescreen ein Widget von Glimpse hinzugefügt werden.
 
 # Tipps
 
-Wird das Widget nicht richtig angezeigt (weiße Seite), dann am besten in den Widget-Oprionen den "Render Delay" auf 5 sec. stellen.
+Wird das Widget nicht richtig angezeigt (weiße Seite), dann am besten in den Widget-Optionen den "Render Delay" auf 5 sec. stellen.
 
-Die grüne Fussleiste kann über die Widget-Optionen deaktiviert werden.
+Die grüne Fußleiste kann über die Widget-Optionen deaktiviert werden.
 
-<IMG src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/4DE49B8E-CFA7-4BB7-9C50-C280B74E9894.jpeg" width="420" alt="Widget options"/>
+<IMG src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/ios-glimpse-settings.jpeg" width="420" alt="Widget options"/>
