@@ -21,8 +21,8 @@ Mit dieser Anleitung lässt sich das Covid-19 Ampel-Widget auf dem Homescreen in
 
 - Auf der sich öffnenden Konfigurationsseite ist unter _Website URL_ die URL des Landkreises einzutragen (Zwischenablage). Ebenso muss der Haken bei 'Enable JavaScript' gesetzt seit. Optional können weiter unten über 'Show top toolbar' und 'Show bottom toolbar' Ränder des Widgets ausgeblendet werden.
 
-    ![widget-settings-marker](https://user-images.githubusercontent.com/25303707/97424132-94b51a80-1910-11eb-8d83-0f17bf81d5fa.png)
+    ![widget-settings-marker](https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/android-configure-1.png)
 
 - Tippt man nun auf 'Ok', wird das Widget zum Homescreen hinzugefügt.
     
-    <img src="https://user-images.githubusercontent.com/25303707/97424184-a72f5400-1910-11eb-84e9-01d0dadab5bc.png" width=240/>
+    <img src="https://raw.githubusercontent.com/stritti/covid-ampel-widget/main/public/help/android-covid-19-ampel-widget.png" width=240/>
